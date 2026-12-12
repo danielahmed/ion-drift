@@ -1,0 +1,13 @@
+config_version=5
+[application]
+config/name="Ion Drift"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/size/window_width_override=360
+window/size/window_height_override=640
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+[rendering]
+renderer/rendering_method="gl_compatibility"
